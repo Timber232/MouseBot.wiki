@@ -1,1 +1,1 @@
-[Test](/MouseBot/src/com/lawlesschickens/mousebot/MouseBot.java)
+[Test](https://github.com/Timber232/MouseBot/blob/master/src/com/lawlesschickens/mousebot/MouseBot.java#L28)
