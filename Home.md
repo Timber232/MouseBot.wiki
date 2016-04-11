@@ -1,1 +1,1 @@
-(Test)[MouseBot/src/com/lawlesschickens/mousebot/MouseBot.java]
+[Test](MouseBot/src/com/lawlesschickens/mousebot/MouseBot.java)
